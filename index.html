@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birendra Behera — Retro Pixel Portfolio</title>
+  <meta
+    name="description"
+    content="Retro gamified pixel-art portfolio of Birendra Behera — Data Analyst & AI/ML Engineer, MCA at JNU (2026–2028)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=VT323&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Retro HUD Header -->
+  <header class="hud-header" id="top">
+    <div class="container hud-inner">
+      <div class="brand-cluster">
+        <button
+          type="button"
+          class="header-avatar-slot"
+          id="header-avatar-slot"
+          aria-label="Open Birendra pixel profile and links"
+          title="Open Profile & Links"
+        >
+          <img
+            src="assets/profile-pixel.png"
+            alt="Birendra Behera pixel character"
+            id="header-avatar-img"
+          />
+        </button>
+        <span class="brand-name">BIRENDRA <span class="brand-sub">BEHERA</span></span>
+      </div>
+
+      <div class="hud-controls">
+        <span class="stat-chip">STAGE <strong id="hud-stage">00/06</strong></span>
+        <button type="button" class="hud-action-btn" id="drive-btn">DRIVE CAR</button>
+        <button type="button" class="hud-action-btn links-btn" id="open-links-btn">LINKS</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-stage-wrap">
+    <section class="arcade-section" id="arcade">
+      <div class="container">
+        <div class="arcade-cabinet">
+          <div class="cabinet-topbar">
+            <span class="cabinet-label" id="cabinet-label">STAGE 00 // TOUCH THE CAR TO START</span>
+            <span class="stage-dots" id="stage-dots" aria-hidden="true"></span>
+          </div>
+
+          <div class="canvas-stage" id="canvas-stage">
+            <canvas
+              id="game-canvas"
+              width="960"
+              height="500"
+              aria-label="Interactive pixel city with fire car. Touch car to advance through About Me, About Details, Education, Projects, Experience, and Tech Stack Attack."
+            ></canvas>
+
+            <!-- Touch Car Prompt -->
+            <button type="button" class="car-prompt" id="car-prompt">
+              <span>TOUCH CAR</span>
+              <span class="prompt-arrow">▼</span>
+            </button>
+
+            <!-- Stage 1: Big About Me Popover (Back Side of Car) -->
+            <div class="pixel-rpg-window big-popover" id="win-about" hidden>
+              <div class="rpg-titlebar">
+                <span class="rpg-sparkle" aria-hidden="true">✦</span>
+                <span class="rpg-filename">About_Me.txt</span>
+                <span class="rpg-planet" aria-hidden="true"></span>
+                <div class="rpg-win-btns">
+                  <span aria-hidden="true">_</span>
+                  <span aria-hidden="true">□</span>
+                  <button type="button" class="rpg-close-btn" aria-label="Close popup and show car">×</button>
+                </div>
+              </div>
+              <div class="rpg-body-wrap">
+                <div class="rpg-screen big-screen">
+                  <h2 class="win-lead">Hi, I'm Birendra Behera</h2>
+                  <p class="win-sub">Data Analyst &amp; AI/ML Engineer · Delhi, India</p>
+                  <p>
+                    I'm currently pursuing my Master of Computer Applications (MCA, 2026–2028) at
+                    Jawaharlal Nehru University (JNU), Delhi. I love exploring AI/ML, building
+                    intelligent data tools, and connecting with people across tech.
+                  </p>
+                  <p>
+                    My journey started with a B.Sc. in Physics from MPC Autonomous College, Odisha,
+                    where I built a rigorous quantitative mindset. Today I apply that foundation to
+                    Retrieval-Augmented Generation (RAG) pipelines and full-stack software.
+                  </p>
+                  <p>
+                    Alongside my studies, I serve as the MCA Placement Coordinator at JNU—living by
+                    the motto: "Learn → Build → More Build."
+                  </p>
+                </div>
+                <div class="rpg-vscroll" aria-hidden="true">
+                  <span class="scroll-arrow">▲</span>
+                  <div class="vtrack"><span class="vthumb"></span></div>
+                  <span class="scroll-arrow">▼</span>
+                </div>
+              </div>
+              <div class="rpg-hscroll" aria-hidden="true">
+                <span class="scroll-arrow">◀</span>
+                <div class="htrack"><span class="hthumb"></span></div>
+                <span class="scroll-arrow">▶</span>
+                <span class="scroll-heart">♥</span>
+              </div>
+            </div>
+
+            <!-- Stage 2: About Me Detail -->
+            <div class="pixel-rpg-window big-popover" id="win-about-detail" hidden>
+              <div class="rpg-titlebar">
+                <span class="rpg-sparkle" aria-hidden="true">✦</span>
+                <span class="rpg-filename">About_Detail.txt</span>
+                <span class="rpg-planet" aria-hidden="true"></span>
+                <div class="rpg-win-btns">
+                  <span aria-hidden="true">_</span>
+                  <span aria-hidden="true">□</span>
+                  <button type="button" class="rpg-close-btn" aria-label="Close popup and show car">×</button>
+                </div>
+              </div>
+              <div class="rpg-body-wrap">
+                <div class="rpg-screen big-screen">
+                  <h2 class="win-lead">Analytical Roots &amp; Builder Focus</h2>
+                  <p>
+                    Combining a Physics-trained analytical mindset with hands-on software
+                    engineering, I design systems that turn unstructured data into clear, actionable
+                    answers—backed by prior experience in Graphic Design and Site Management.
+                  </p>
+                  <div class="detail-grid">
+                    <div><span>LOCATION</span><strong>Delhi, India</strong></div>
+                    <div><span>TARGET ROLES</span><strong>Data Analyst · AI/ML Engineer</strong></div>
+                    <div><span>DEGREE</span><strong>MCA @ JNU (2026–2028)</strong></div>
+                    <div><span>CAMPUS ROLE</span><strong>MCA Placement Coordinator</strong></div>
+                    <div><span>GITHUB</span><strong>github.com/buildwithsitu</strong></div>
+                    <div><span>EMAIL</span><strong>bachelorthought046@gmail.com</strong></div>
+                  </div>
+                </div>
+                <div class="rpg-vscroll" aria-hidden="true">
+                  <span class="scroll-arrow">▲</span>
+                  <div class="vtrack"><span class="vthumb"></span></div>
+                  <span class="scroll-arrow">▼</span>
+                </div>
+              </div>
+              <div class="rpg-hscroll" aria-hidden="true">
+                <span class="scroll-arrow">◀</span>
+                <div class="htrack"><span class="hthumb"></span></div>
+                <span class="scroll-arrow">▶</span>
+                <span class="scroll-heart">♥</span>
+              </div>
+            </div>
+
+            <!-- Stage 3: Education -->
+            <div class="pixel-rpg-window big-popover" id="win-education" hidden>
+              <div class="rpg-titlebar">
+                <span class="rpg-sparkle" aria-hidden="true">✦</span>
+                <span class="rpg-filename">Education.log</span>
+                <span class="rpg-planet" aria-hidden="true"></span>
+                <div class="rpg-win-btns">
+                  <span aria-hidden="true">_</span>
+                  <span aria-hidden="true">□</span>
+                  <button type="button" class="rpg-close-btn" aria-label="Close popup and show car">×</button>
+                </div>
+              </div>
+              <div class="rpg-body-wrap">
+                <div class="rpg-screen big-screen">
+                  <div class="log-item">
+                    <span class="log-badge">2026 – 2028 · NEW DELHI</span>
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <p class="log-org">Jawaharlal Nehru University (JNU), Delhi</p>
+                    <p>
+                      Focusing on Data Analytics, Machine Learning, RAG architectures, Databases,
+                      and Full-Stack Software Engineering while serving as MCA Placement Coordinator.
+                    </p>
+                  </div>
+                  <div class="log-item">
+                    <span class="log-badge">UNDERGRADUATE · ODISHA</span>
+                    <h3>Bachelor of Science (B.Sc.) in Physics</h3>
+                    <p class="log-org">MPC Autonomous College, Baripada, Odisha</p>
+                    <p>
+                      Built strong mathematical modeling intuition, statistical reasoning, and
+                      structured scientific problem-solving skills.
+                    </p>
+                  </div>
+                </div>
+                <div class="rpg-vscroll" aria-hidden="true">
+                  <span class="scroll-arrow">▲</span>
+                  <div class="vtrack"><span class="vthumb"></span></div>
+                  <span class="scroll-arrow">▼</span>
+                </div>
+              </div>
+              <div class="rpg-hscroll" aria-hidden="true">
+                <span class="scroll-arrow">◀</span>
+                <div class="htrack"><span class="hthumb"></span></div>
+                <span class="scroll-arrow">▶</span>
+                <span class="scroll-heart">♥</span>
+              </div>
+            </div>
+
+            <!-- Stage 4: Projects -->
+            <div class="pixel-rpg-window big-popover" id="win-projects" hidden>
+              <div class="rpg-titlebar">
+                <span class="rpg-sparkle" aria-hidden="true">✦</span>
+                <span class="rpg-filename">Projects.exe</span>
+                <span class="rpg-planet" aria-hidden="true"></span>
+                <div class="rpg-win-btns">
+                  <span aria-hidden="true">_</span>
+                  <span aria-hidden="true">□</span>
+                  <button type="button" class="rpg-close-btn" aria-label="Close popup and show car">×</button>
+                </div>
+              </div>
+              <div class="rpg-body-wrap">
+                <div class="rpg-screen big-screen projects-screen">
+                  <div class="proj-entry">
+                    <div class="proj-entry-head">
+                      <strong>01. Agri Crop Management Q&amp;A (Agri-RAG)</strong>
+                      <div class="proj-entry-links">
+                        <a href="https://birendra.streamlit.app/" target="_blank" rel="noopener noreferrer">LIVE</a>
+                        <a href="https://github.com/buildwithsitu/agri-rag" target="_blank" rel="noopener noreferrer">CODE</a>
+                      </div>
+                    </div>
+                    <p>
+                      RAG system for crop management, cotton pest control, tomato disease
+                      prevention, and wheat guides using Python, LangChain, ChromaDB, PyPDF,
+                      OpenAI/Gemini &amp; Streamlit.
+                    </p>
+                  </div>
+
+                  <div class="proj-entry">
+                    <div class="proj-entry-head">
+                      <strong>02. ExamMate AI — Placement Prep Platform</strong>
+                      <div class="proj-entry-links">
+                        <a href="https://github.com/buildwithsitu/ai-exam-preparation" target="_blank" rel="noopener noreferrer">CODE</a>
+                      </div>
+                    </div>
+                    <p>
+                      14-route React 18 + TypeScript + Tailwind SPA paired with a Flask REST API,
+                      SQLAlchemy, Alembic migrations, PostgreSQL, PyJWT auth, Docker &amp; Pytest.
+                    </p>
+                  </div>
+
+                  <div class="proj-entry">
+                    <div class="proj-entry-head">
+                      <strong>03. Data Science &amp; Python Repositories</strong>
+                      <div class="proj-entry-links">
+                        <a href="https://github.com/buildwithsitu" target="_blank" rel="noopener noreferrer">GITHUB</a>
+                      </div>
+                    </div>
+                    <p>
+                      Learning-in-public repos including data-science-journey,
+                      buildwithsitu-using-python, and TASKS-MANAGER CLI.
+                    </p>
+                  </div>
+                </div>
+                <div class="rpg-vscroll" aria-hidden="true">
+                  <span class="scroll-arrow">▲</span>
+                  <div class="vtrack"><span class="vthumb"></span></div>
+                  <span class="scroll-arrow">▼</span>
+                </div>
+              </div>
+              <div class="rpg-hscroll" aria-hidden="true">
+                <span class="scroll-arrow">◀</span>
+                <div class="htrack"><span class="hthumb"></span></div>
+                <span class="scroll-arrow">▶</span>
+                <span class="scroll-heart">♥</span>
+              </div>
+            </div>
+
+            <!-- Stage 5: Experience & Certifications -->
+            <div class="pixel-rpg-window big-popover" id="win-experience" hidden>
+              <div class="rpg-titlebar">
+                <span class="rpg-sparkle" aria-hidden="true">✦</span>
+                <span class="rpg-filename">Experience.log</span>
+                <span class="rpg-planet" aria-hidden="true"></span>
+                <div class="rpg-win-btns">
+                  <span aria-hidden="true">_</span>
+                  <span aria-hidden="true">□</span>
+                  <button type="button" class="rpg-close-btn" aria-label="Close popup and show car">×</button>
+                </div>
+              </div>
+              <div class="rpg-body-wrap">
+                <div class="rpg-screen big-screen">
+                  <div class="log-item">
+                    <span class="log-badge">2026 – PRESENT · JNU, DELHI</span>
+                    <h3>MCA Placement Coordinator</h3>
+                    <p>
+                      Leading student placement drives, corporate outreach, scheduling, and peer
+                      career readiness with strong leadership and communication.
+                    </p>
+                  </div>
+                  <div class="log-item">
+                    <span class="log-badge">OPERATIONS</span>
+                    <h3>Site Manager</h3>
+                    <p>
+                      Coordinated on-site workflows, team execution, and daily operational targets
+                      under tight deadlines.
+                    </p>
+                  </div>
+                  <div class="log-item">
+                    <span class="log-badge">CREATIVE</span>
+                    <h3>Graphic Designer</h3>
+                    <p>
+                      Designed visual assets, branding graphics, and structured digital layouts.
+                    </p>
+                  </div>
+                  <div class="proj-certs">
+                    <span>CERTIFICATIONS: Python Programming (Scaler) · Flask Web Dev (Great Learning)</span>
+                  </div>
+                </div>
+                <div class="rpg-vscroll" aria-hidden="true">
+                  <span class="scroll-arrow">▲</span>
+                  <div class="vtrack"><span class="vthumb"></span></div>
+                  <span class="scroll-arrow">▼</span>
+                </div>
+              </div>
+              <div class="rpg-hscroll" aria-hidden="true">
+                <span class="scroll-arrow">◀</span>
+                <div class="htrack"><span class="hthumb"></span></div>
+                <span class="scroll-arrow">▶</span>
+                <span class="scroll-heart">♥</span>
+              </div>
+            </div>
+
+            <!-- Stage 6: Tech Stack Attack HUD -->
+            <div class="attack-hud" id="attack-hud" hidden>
+              <div class="attack-title">TECH STACK ATTACK!</div>
+              <div class="hp-row">
+                <span>CAR HP</span>
+                <div class="hp-track"><div class="hp-fill" id="hp-fill"></div></div>
+                <span id="hit-counter">0/8</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cabinet-footer">
+            <span id="cabinet-hint">TOUCH CAR: ABOUT ME → DETAILS → EDUCATION → PROJECTS → EXPERIENCE → TECH ATTACK</span>
+            <button type="button" class="next-car-btn" id="next-car-btn">NEXT STAGE ▶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Blurred Pixel Profile & Pure Icon Links Modal (Photo + Icons + Cross ONLY) -->
+  <div
+    class="pixel-modal"
+    id="links-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Profile and Social Links"
+    hidden
+  >
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">
+        ✕
+      </button>
+
+      <img
+        src="assets/profile-pixel.png"
+        alt="Birendra Behera pixel character"
+        class="pixel-avatar"
+        id="modal-avatar-img"
+      />
+
+      <!-- Pure Pixel Icons Only (No text) -->
+      <div class="pixel-social-row" aria-label="Social Links">
+        <a
+          href="https://in.linkedin.com/in/buildwithsitu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="pixel-social-tile tile-linkedin"
+          title="LinkedIn"
+          aria-label="LinkedIn"
+        >
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="2" y="2" width="2" height="2" fill="currentColor" />
+            <rect x="2" y="6" width="2" height="8" fill="currentColor" />
+            <rect x="6" y="6" width="2" height="8" fill="currentColor" />
+            <rect x="8" y="6" width="4" height="2" fill="currentColor" />
+            <rect x="12" y="8" width="2" height="6" fill="currentColor" />
+          </svg>
+        </a>
+
+        <a
+          href="https://github.com/buildwithsitu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="pixel-social-tile tile-github"
+          title="GitHub"
+          aria-label="GitHub"
+        >
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="5" y="1" width="6" height="1" fill="currentColor" />
+            <rect x="3" y="2" width="2" height="2" fill="currentColor" />
+            <rect x="11" y="2" width="2" height="2" fill="currentColor" />
+            <rect x="2" y="4" width="12" height="5" fill="currentColor" />
+            <rect x="3" y="9" width="10" height="2" fill="currentColor" />
+            <rect x="5" y="11" width="6" height="4" fill="currentColor" />
+            <rect x="2" y="11" width="2" height="2" fill="currentColor" />
+            <rect x="4" y="12" width="1" height="2" fill="currentColor" />
+            <rect x="5" y="5" width="2" height="2" fill="#2d103b" />
+            <rect x="9" y="5" width="2" height="2" fill="#2d103b" />
+          </svg>
+        </a>
+
+        <a
+          href="mailto:bachelorthought046@gmail.com"
+          class="pixel-social-tile tile-mail"
+          title="Email"
+          aria-label="Email"
+        >
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="3" width="14" height="10" fill="currentColor" />
+            <rect x="2" y="4" width="12" height="1" fill="#3a1654" />
+            <rect x="4" y="5" width="8" height="1" fill="#3a1654" />
+            <rect x="6" y="6" width="4" height="1" fill="#3a1654" />
+            <rect x="7" y="7" width="2" height="1" fill="#3a1654" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
