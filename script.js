@@ -51,6 +51,7 @@
   // ---------------- Modal & Smooth Profile Move to Header Slot ----------------
   function openLinksModal() {
     if (!linksModal) return;
+    if (headerAvatarSlot) headerAvatarSlot.classList.add("is-flying");
     linksModal.hidden = false;
   }
 
